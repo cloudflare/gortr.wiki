@@ -2,9 +2,17 @@
 
 **Resource Public Key Infrastructure** is a framework to ensure and IP and an ASN are authorized to be announced on the Internet and deploy origin validation to reject invalid BGP announcements.
 
+## How does validation work?
+
+![RPKI](https://github.com/cloudflare/gortr/wiki/rpki-schema/rpki-schema.png)
+
 # What is RTR?
 
 **Router-to-router protocol** is a method of communicating the validated routes to a network device.
+
+## How does GoRTR work?
+
+![GoRTR](https://github.com/cloudflare/gortr/wiki/rpki-schema/gortr.png)
 
 # What is Cloudflare?
 
