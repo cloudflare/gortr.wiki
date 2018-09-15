@@ -4,7 +4,7 @@
 
 ## How does validation work?
 
-![RPKI](https://github.com/cloudflare/gortr/wiki/rpki-schema/rpki-schema.png)
+![RPKI](https://github.com/cloudflare/gortr/wiki/rpki-schema.png)
 
 # What is RTR?
 
@@ -12,7 +12,7 @@
 
 ## How does GoRTR work?
 
-![GoRTR](https://github.com/cloudflare/gortr/wiki/rpki-schema/gortr.png)
+![GoRTR](https://github.com/cloudflare/gortr/wiki/gortr.png)
 
 # What is Cloudflare?
 
